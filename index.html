@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>YouTube copy</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+	</head>
+	<body>
+		<header class="fixed top-0 left-0 bg-white z-50">
+			<div
+				class="w-[1700px] h-[60px] m-[auto] flex justify-between mt-[15px] shadow-md"
+			>
+				<div class="absolute">
+					<img
+						class="ml-[32px] w-[110px] h-[90px] relative bottom-[30px]"
+						src="./img/youtube.png"
+						alt=""
+					/>
+				</div>
+				<input
+					class="rounded-[50px] border-[1px] w-[450px] h-[35px] ml-[470px]"
+					placeholder="Введите запрос"
+				/>
+				<div class="absolute">
+					<img
+						class="w-[30px] h-[30px] relative left-[930px]"
+						src="./img/icon voice.png"
+						alt=""
+					/>
+					<img
+						class="w-[25px] h-[25px] relative left-[1420px] bottom-[18px]"
+						src="./img/уведомление.png"
+						alt=""
+					/>
+					<img
+						class="w-[30px] h-[30px] relative left-[1470px] bottom-[45px] rounded-[50px]"
+						src="./img/photo_2025-09-18_16-44-02.jpg"
+						alt=""
+					/>
+					<img
+						class="w-[25px] h-[25px] relative left-[885px] bottom-[81px]"
+						src="./img/search icon.png"
+						alt=""
+					/>
+				</div>
+				<button
+					class="w-[121px] h-[45px] flex items-center text-[14px] border-[0.5px] rounded-[50px] pl-[22px] mr-[330px]"
+				>
+					<img class="w-[19px] mr-[7px]" src="./img/+.png" alt="" />
+					<h1>Создать</h1>
+				</button>
+			</div>
+		</header>
+		<div
+			class="w-[1200px] h-[60px] m-[auto] flex justify-between mt-[5px] mr-[1px] fixed left-[280px] backdrop-blur-md"
+		>
+			<button
+				class="w-[65px] h-[45px] border-[1px] rounded-[8px] border-[#EFEFEF] font-regular text-[14px] flex items-center bg-black text-white [8px]"
+			>
+				<h1 class="ml-[13px]">Все</h1>
+			</button>
+			<button
+				class="w-[121px] h-[45px] flex items-center font-regular text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[24px]">Музыка</h1>
+			</button>
+			<button
+				class="w-[121px] h-[45px] flex items-center font-regular text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[18px] mr-[11px]">Мультфильмы</h1>
+			</button>
+
+			<button
+				class="w-[128px] h-[45px] font-regular flex items-center text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[16px]">Видеоигры</h1>
+			</button>
+
+			<button
+				class="w-[148px] h-[45px] font-regular flex items-center text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[16px]">Сейчас в эфире</h1>
+			</button>
+			<button
+				class="w-[125px] h-[45px] font-regular flex items-center text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[20px]">Анимация</h1>
+			</button>
+			<button
+				class="w-[75px] h-[45px] font-regular flex items-center text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[20px]">Реп</h1>
+			</button>
+			<button
+				class="w-[183px] h-[45px] font-regular flex items-center text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[16px]">Экшен и приключения</h1>
+			</button>
+			<button
+				class="w-[111px] h-[45px] font-regular flex items-center text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[16px]">Кулинария</h1>
+			</button>
+			<button
+				class="w-[163px] h-[45px] font-regular flex items-center text-[14px] border-[1px] rounded-[8px] border-[#EFEFEF] bg-gray-50 ml-[8px]"
+			>
+				<h1 class="ml-[25px]">Просмотренно</h1>
+			</button>
+		</div>
+		<div class="w-[250px] h-[1390px] shadow-md mt-[76px]">
+			<div class="w-[250px] h-[183px]">
+				<button
+					class="w-[200px] h-[48px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[23px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[24px] mr-[18px]" src="./img/icon home.png" alt="" />
+					<a href="https://www.youtube.com/">Главное</a>
+				</button>
+				<button
+					class="w-[200px] h-[48px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[23px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[24px] mr-[18px]" src="./img/iconshorts.webp" alt="" />
+					<a href="https://www.youtube.com/shorts/rllcqL7jrpw">Shorts</a>
+				</button>
+				<button
+					class="w-[200px] h-[48px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[23px] mt-[17px] hover:bg-gray-200"
+				>
+					<img
+						class="w-[24px] mr-[18px]"
+						src="./img/иконка подписки.png"
+						alt=""
+					/>
+					<a href="https://www.youtube.com/feed/subscriptions">Подписки</a>
+				</button>
+				<p>--------------------------------------</p>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[23px] mt-[17px] hover:bg-gray-200"
+				>
+					<h1 class="ml-[29px]">Вы ></h1>
+				</button>
+				<button
+					class="w-[200px] h-[42px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[23px] mt-[17px] hover:bg-gray-200"
+				>
+					<img
+						class="w-[24px] mr-[18px]"
+						src="./img/иконка истории.png"
+						alt=""
+					/>
+					<a href="https://www.youtube.com/feed/history">Истории</a>
+				</button>
+				<button
+					class="w-[200px] h-[42px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[23px] mt-[17px] hover:bg-gray-200"
+				>
+					<img
+						class="w-[24px] mr-[18px]"
+						src="./img/playlist icon.png"
+						alt=""
+					/>
+					<a href="https://www.youtube.com/feed/playlists">Плейлисты</a>
+				</button>
+				<button
+					class="w-[200px] h-[42px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[23px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[24px] mr-[18px]" src="./img/oclock icon.png" alt="" />
+					<a href="https://www.youtube.com/playlist?list=WL">Смотреть позже</a>
+				</button>
+				<button
+					class="w-[200px] h-[42px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[23px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[24px] mr-[18px]" src="./img/like icon.png" alt="" />
+					<a href="https://www.youtube.com/playlist?list=LL">Понравившиеся</a>
+				</button>
+				<p>--------------------------------------</p>
+				<h1 class="ml-[25px] mt-[12px] font-normal text-lg">Подписки</h1>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[15px] mt-[17px] hover:bg-gray-200"
+				>
+					<img
+						class="w-[27px] mr-[18px] rounded-[50px]"
+						src="./img/nursultan teacher.jpg"
+						alt=""
+					/>
+					<a href="https://www.youtube.com/@nur6ultan">Нурсултан Улвн уу...</a>
+				</button>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[15px] mt-[17px] hover:bg-gray-200"
+				>
+					<img
+						class="w-[22px] mr-[18px] rounded-[50px]"
+						src="./img/red group.jpg"
+						alt=""
+					/>
+					<a href="https://www.youtube.com/@REDGroup">Red Group</a>
+				</button>
+				<p>--------------------------------------</p>
+				<h1 class="ml-[25px] mt-[12px] font-normal text-lg">Навигатор</h1>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[15px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[27px] mr-[18px]" src="./img/icon music.png" alt="" />
+					<a href="https://www.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ"
+						>Музыка</a
+					>
+				</button>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[15px] mt-[17px] hover:bg-gray-200"
+				>
+					<img
+						class="w-[22px] mr-[18px]"
+						src="./img/nрансляция икон.png"
+						alt=""
+					/>
+					<a href="https://www.youtube.com/channel/UC4R8DWoMoI7CAwX8_LjQHig"
+						>Трансляции</a
+					>
+				</button>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[15px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[24px] mr-[18px]" src="./img/game icon.png" alt="" />
+					<a href="https://www.youtube.com/gaming">Видео игры</a>
+				</button>
+				<p>--------------------------------------</p>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[15px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[23px] mr-[18px]" src="./img/icon setting.png" alt="" />
+					<a href="https://www.youtube.com/account">Настройка</a>
+				</button>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[15px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[22px] mr-[18px]" src="./img/icon flag.png" alt="" />
+					<a href="https://www.youtube.com/reporthistory">Жалобы</a>
+				</button>
+				<button
+					class="w-[200px] h-[37px] flex items-center text-[16px] border-[1px] rounded-[13px] border-none ml-[15px] mt-[17px] hover:bg-gray-200"
+				>
+					<img class="w-[28px] mr-[18px]" src="./img/отзыв.png" alt="" />
+					<h1 class="ml-[5px]">Отправить отзыв</h1>
+				</button>
+				<p>--------------------------------------</p>
+				<div class="w-[190px] ml-[13px]">
+					<div class="w-[190px] ml-[12px]">
+						<a
+							href="https://www.youtube.com/howyoutubeworks/copyright/"
+							class="no-underline text-gray-500"
+							>О сервисе Прессе Авторские права Связаться с нами Авторам
+							Рекламодателям Разработчикам</a
+						>
+					</div>
+					<div class="w-[190px] ml-[12px] mt-[13px]">
+						<a
+							href="https://www.youtube.com/howyoutubeworks/our-policies/"
+							class="no-underline text-gray-500"
+							>Условия использования Конфиденциальность Правила и безопасность
+							Как работает YouTube Тестирование новых функций</a
+						>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="w-[1200px] h-[1300px] ml-[280px] mt-[-1320px] ">
+			<div class="flex flex-wrap justify-between">
+				<iframe
+					class="rounded-[12px]"
+					src="https://www.youtube.com/embed/DdsMLkPaa-Q"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px]"
+					src="https://www.youtube.com/embed/19CHy5QP3yo"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px]"
+					src="https://www.youtube.com/embed/VRhuKMQz700"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/k35Jt-VnzO8"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/etC5TVVsAA4"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/pdEyWhOZcP8"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/QMm_nyObCA0"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/H0PzFk6vqYo"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/Z0GLWSU0XvE"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/LxKDw10zjuE"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/yO3Ep_bQYgw"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+				<iframe
+					class="rounded-[12px] mt-[11px]"
+					src="https://www.youtube.com/embed/Fbsusu0xfpY"
+					frameborder="0"
+					allow="autoplay"
+					allowfullscreen
+					height="235px"
+					width="389px"
+				></iframe>
+			</div>
+		</div>
+	</body>
+</html>
